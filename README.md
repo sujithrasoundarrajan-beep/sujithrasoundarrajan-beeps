@@ -7,7 +7,9 @@
 ## 🛠️ Skills
 - Python  
 - HTML & CSS  
-- Data Analysis 
+- Data Analysis
+- Excel
+- Power BI 
 - Simple Web Designing  
 
 ## 📌 What I'm Working On
